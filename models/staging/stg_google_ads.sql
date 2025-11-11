@@ -14,7 +14,7 @@ renamed as (
         date as campaign_date
     from source
 )
-
+--working
 select * from renamed
 
 

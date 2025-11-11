@@ -1,7 +1,7 @@
 with source as (
     select * from {{ source('raw', 'meta_ads') }}
 ),
-
+--working
 renamed as (
     select
         campaign_id,
