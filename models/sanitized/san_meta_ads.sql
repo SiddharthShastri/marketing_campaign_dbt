@@ -15,5 +15,5 @@ select
 from source
 where campaign_name not ilike '%test%'
 
-
+--working
 

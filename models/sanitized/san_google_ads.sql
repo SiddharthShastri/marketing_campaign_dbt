@@ -1,7 +1,7 @@
 with source as (
     select * from {{ ref('stg_google_ads') }}
 )
-
+--working
 select
     campaign_id,
     campaign_name,
