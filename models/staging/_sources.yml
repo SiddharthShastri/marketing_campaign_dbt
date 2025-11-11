@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    database: MARKETING_ANALYTICS
+    schema: RAW
+    tables:
+      - name: google_ads
+      - name: meta_ads
+      - name: email_campaigns
